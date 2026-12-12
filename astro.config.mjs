@@ -37,6 +37,7 @@ export default defineConfig({
       {label:'Laboratorio de lógica',autogenerate:{directory:'laboratorio'}},
       {label:'Mi progreso',slug:'progreso'},
       {label:'Colecciones y streams',autogenerate:{directory:'colecciones'}},
+      {label:'Programación orientada a objetos',autogenerate:{directory:'poo'}},
       {label:'Ejercicios',collapsed:true,autogenerate:{directory:'ejercicios'}},
       {label:'Referencia y procedencia',collapsed:true,autogenerate:{directory:'referencia'}},
       {label:'Material visual',collapsed:true,autogenerate:{directory:'material'}}

@@ -16,7 +16,7 @@ La documentación se genera con Astro + Starlight. Consulta [cómo ejecutar y am
 4. Ejecuta casos normales y límites; después compara el razonamiento con la solución.
 5. Vuelve al tema relacionado cuando una instrucción no tenga un propósito claro.
 
-Los ejemplos del repositorio anterior son **didácticos propios** y no se atribuyen al profesor. La nueva web incluye también los apuntes aportados al proyecto (días 2–10) y sus advertencias de procedencia. [Procedencia, alcance y fuentes](docs/procedencia-y-fuentes.md).
+Los ejemplos del repositorio anterior son **didácticos propios** y no se atribuyen al profesor. La nueva web incluye también los apuntes aportados al proyecto (días 2–13 y sesiones posteriores de static y Biblioteca) y sus advertencias de procedencia. [Procedencia, alcance y fuentes](docs/procedencia-y-fuentes.md).
 
 ## Índice de aprendizaje
 
@@ -100,6 +100,14 @@ Los ejemplos del repositorio anterior son **didácticos propios** y no se atribu
 - [Hashtable: operaciones, Enumeration y eliminación con Iterator](docs/12-mapas/hashtable.md)
 - [HashMap: recorridos, contadores y diferencias con Hashtable](docs/12-mapas/hashmap.md)
 - [Tres ejercicios nuevos](docs/12-mapas/ejercicios.md) · [Soluciones razonadas](docs/12-mapas/soluciones.md)
+
+### 13. [Programación orientada a objetos](web-content/poo/README.md)
+
+- [Clases y encapsulación](web-content/poo/clases-y-objetos.md)
+- [Relaciones y referencias](web-content/poo/relaciones-y-referencias.md)
+- [Búsquedas y validaciones](web-content/poo/busquedas-y-validaciones.md)
+- [Static](web-content/poo/static.md)
+- [Biblioteca](web-content/poo/biblioteca.md) · [Práctica autónoma](web-content/poo/practica.md)
 
 ## Ejercicios, soluciones y consulta
 

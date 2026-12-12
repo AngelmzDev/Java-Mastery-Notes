@@ -2,7 +2,11 @@
 
 ## Actualización de la web
 
-La migración incorpora ahora los apuntes completos de los días 2–10 y el cuaderno integrado de colecciones, aportados al proyecto. Las páginas antiguas conservan su procedencia histórica: no se convierten automáticamente en contenido de clase. Las nuevas fichas cronológicas enlazan con las fuentes disponibles y diferencian las ampliaciones de los días 4 y 8 y de la guía de colecciones. Se han anonimizado nombres de ejemplo e identificadores de grabaciones; no se incluyen grabaciones, transcripciones originales ni libros completos.
+La migración incorpora ahora los apuntes completos de los días 2–13 y el cuaderno integrado de colecciones, aportados al proyecto. Las páginas antiguas conservan su procedencia histórica: no se convierten automáticamente en contenido de clase. Las nuevas fichas cronológicas enlazan con las fuentes disponibles y diferencian las ampliaciones de los días 4 y 8 y de la guía de colecciones. Se han anonimizado nombres de ejemplo e identificadores de grabaciones; no se incluyen grabaciones, transcripciones originales ni libros completos.
+
+## Actualización: programación orientada a objetos
+
+Se incorporan los apuntes derivados de los días 11 (banco y POO), 12 (Coche, carrera y relaciones), 13 (Colegio) y las dos sesiones de static y Biblioteca sin numeración oficial confirmada. Se conservan las advertencias de reconstrucción, discrepancias del código y ampliación de enum. No se reproducen conversaciones personales ni libros. La ruta POO y sus ejercicios son elaboración didáctica propia; no constituyen una transcripción ni una solución literal del profesor. Las pruebas web no acreditan que todos los fragmentos de los apuntes compilen.
 
 ## Qué se utilizó en la versión anterior
 
@@ -46,6 +50,6 @@ Las explicaciones se redactan de forma propia. Las referencias permiten contrast
 - [Crear un proyecto en IntelliJ IDEA](https://www.jetbrains.com/help/idea/creating-and-running-your-first-java-application.html): configuración del IDE. La guía actual usa versiones más nuevas; estos apuntes eligen explícitamente JDK 23, clase normal y main clásico.
 - [Tutorial oficial de Git](https://git-scm.com/docs/gittutorial): repositorio, preparación, commits y remoto.
 
-La documentación de API incluye muchas funciones fuera de nuestro alcance. No es necesario estudiarlas todas. No se introducen colecciones ni programación orientada a objetos avanzada por aparecer en una referencia.
+La documentación de API incluye muchas funciones fuera de nuestro alcance. No es necesario estudiarlas todas. No se introduce programación orientada a objetos avanzada por aparecer en una referencia.
 
 [Índice principal](../README.md)

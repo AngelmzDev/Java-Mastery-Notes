@@ -45,9 +45,11 @@ def resolve(url):
 def main():
     pages = {p: Page(p.read_text(encoding='utf-8')) for p in ROOT.rglob('*.html')}
     expected = ['index.html', 'clases/index.html', 'colecciones/guia-integrada/index.html',
-                'laboratorio/trazas/index.html', 'laboratorio/colocacion/index.html']
-    expected += [f'clases/apuntes/dia-{i:02d}/index.html' for i in range(2, 11)]
-    expected += [f'clases/dia-{i:02d}/index.html' for i in range(2, 11)]
+                'laboratorio/trazas/index.html', 'laboratorio/colocacion/index.html',
+                'poo/index.html', 'poo/apuntes-static-biblioteca/index.html',
+                'poo/biblioteca/index.html', 'poo/practica/index.html']
+    expected += [f'clases/apuntes/dia-{i:02d}/index.html' for i in range(2, 14)]
+    expected += [f'clases/dia-{i:02d}/index.html' for i in range(2, 14)]
     missing = [x for x in expected if ROOT / x not in pages]
     if not (ROOT / 'pagefind/pagefind.js').is_file():
         missing.append('pagefind/pagefind.js')

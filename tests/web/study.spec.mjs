@@ -67,3 +67,13 @@ test('home has learning routes and progress persists across reload',async ({page
  await expect(block).toHaveValue('done');
  await expect(page.locator('[data-count="done"]')).toHaveText('1');
 });
+
+
+test('new POO study route links to full class notes', async ({page})=>{
+  await page.goto('clases/dia-13/');
+  await page.getByRole('link',{name:'Leer apuntes completos de esta clase'}).click();
+  await expect(page.getByRole('heading',{level:1})).toContainText('Día 13');
+  await page.goto('poo/biblioteca/');
+  await page.getByRole('link',{name:'Práctica autónoma',exact:true}).last().click();
+  await expect(page.getByRole('heading',{level:1})).toContainText('Práctica autónoma');
+});
