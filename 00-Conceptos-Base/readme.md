@@ -9,7 +9,7 @@ Aquí puedes ver de un vistazo los mapas visuales para entender la lógica de Ja
 
 [📄 Haz clic aquí para abrir la Presentación Los Tipos de Datos(PDF)](Los_5_Elementos_del_Código.pdf)
 ### 🗺️ Tipos de datos y operacionales
-![Infograma Tipos de Datos](tipos%20de%20datos.png)
+![Infograma: tipos de datos en Java para principiantes](tipos%20de%20datos%20para%20principiantes.png)
 
 
 ### 🗺️ Java Scanner (Introducir datos por consola)

@@ -44,7 +44,7 @@ Si editas después de `add`, la nueva edición no entra automáticamente: vuelve
 
 Un `.gitignore` puede excluir `.class`, `out/`, `build/` y configuraciones locales. No excluyas los `.java` o Markdown que quieres compartir. Ignorar un archivo ya seguido por Git no lo retira del historial automáticamente. Nunca guardes contraseñas o tokens.
 
-En este repositorio existe una colisión histórica: `Tipos de datos.png` y `tipos de datos.png` solo se diferencian en mayúsculas. En Windows pueden representar una única ruta local. La nueva documentación no modifica esas imágenes; prepara rutas concretas, evitando `git add .` si aparecen diferencias ajenas al ejercicio.
+Evita también dos archivos cuyo nombre solo cambie en las mayúsculas. En este repositorio pasó con `Tipos de datos.png` y `tipos de datos.png`: en Windows son la misma ruta local y uno tapaba al otro. Se resolvió dando a cada imagen un nombre distinto.
 
 ## Practica
 
