@@ -31,16 +31,16 @@ export default defineConfig({
       {label:'Inicio',link:'/'},
       {label:'Temario',items:directories.map((directory,i)=>({
         label: groups[i] || directory.replace(/^\d+-/,'').replaceAll('-',' '),
-        collapsed:true,autogenerate:{directory:'temario/'+directory}
+        collapsed:true,items:[{autogenerate:{directory:'temario/'+directory}}]
       }))},
-      {label:'Apuntes por clase',autogenerate:{directory:'clases'}},
-      {label:'Laboratorio de lógica',autogenerate:{directory:'laboratorio'}},
+      {label:'Apuntes por clase',items:[{autogenerate:{directory:'clases'}}]},
+      {label:'Laboratorio de lógica',items:[{autogenerate:{directory:'laboratorio'}}]},
       {label:'Mi progreso',slug:'progreso'},
-      {label:'Colecciones y streams',autogenerate:{directory:'colecciones'}},
-      {label:'Programación orientada a objetos',autogenerate:{directory:'poo'}},
-      {label:'Ejercicios',collapsed:true,autogenerate:{directory:'ejercicios'}},
-      {label:'Referencia y procedencia',collapsed:true,autogenerate:{directory:'referencia'}},
-      {label:'Material visual',collapsed:true,autogenerate:{directory:'material'}}
+      {label:'Colecciones y streams',items:[{autogenerate:{directory:'colecciones'}}]},
+      {label:'Programación orientada a objetos',items:[{autogenerate:{directory:'poo'}}]},
+      {label:'Ejercicios',collapsed:true,items:[{autogenerate:{directory:'ejercicios'}}]},
+      {label:'Referencia y procedencia',collapsed:true,items:[{autogenerate:{directory:'referencia'}}]},
+      {label:'Material visual',collapsed:true,items:[{autogenerate:{directory:'material'}}]}
     ],
   })]
 });
