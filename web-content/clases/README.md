@@ -12,4 +12,9 @@
 - [Día 9 — ArrayList, HashMap y lambdas](dia-09.md) · [Apuntes completos](apuntes/dia-09.md)
 - [Día 10 — Ordenación, predicados y streams](dia-10.md) · [Apuntes completos](apuntes/dia-10.md)
 
+- [Día 11 — Banco y primera clase propia](dia-11.md) · [Apuntes completos](apuntes/dia-11.md)
+- [Día 12 — Encapsulación, carrera y relaciones](dia-12.md) · [Apuntes completos](apuntes/dia-12.md)
+- [Día 13 — Colegio](dia-13.md) · [Apuntes completos](apuntes/dia-13.md)
+- [Sesiones posteriores — Static y Biblioteca](../poo/apuntes-static-biblioteca.md) · [Ruta de repaso](../poo/biblioteca.md)
+
 No se dispone de una clase 1 entre los apuntes aportados. Las ampliaciones de los días 4 y 8 y de la guía integrada de colecciones mantienen su condición de apoyo didáctico. Los apuntes completos se han incorporado con sus advertencias de fidelidad y anonimización de identificadores conocidos. No son transcripciones originales.

@@ -17,6 +17,12 @@ Ruta de aprendizaje:
 
 La distinción formal entre List y ArrayList se trata como apoyo didáctico en la guía integrada, no como explicación desarrollada en el audio.
 
+## Continuar con objetos
+
+- [Banco: cierre de colecciones (día 11)](../clases/dia-11.md).
+- [Buscar y validar objetos en colecciones](../poo/busquedas-y-validaciones.md).
+- [Ruta de POO](../poo/README.md).
+
 ## Material completo
 
 - [Cuaderno integrado de colecciones](guia-integrada.md): reúne ambas clases, el análisis del código de HashMap facilitado y las precisiones didácticas para el ejercicio del banco.

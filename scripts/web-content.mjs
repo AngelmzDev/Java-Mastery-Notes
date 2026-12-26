@@ -73,7 +73,7 @@ export function convert(source, text, routes) {
   const day = source.match(/^web-content\/clases\/dia-(\d{2})\.md$/);
   const full = day && routes.get('web-content/clases/apuntes/dia-'+day[1]+'.md');
   const related = full ? '\n[Leer apuntes completos de esta clase]('+pageUrl(full)+')\n' : '';
-  const home = source === 'README.md' ? '\n## Rutas de estudio por clase\n\n- [Apuntes de los días 2–10]('+base+'clases/)\n- [Colecciones y streams]('+base+'colecciones/)\n- [Laboratorio de lógica interactivo]('+base+'laboratorio/trazas/)\n' : ''; 
+  const home = source === 'README.md' ? '\n## Rutas de estudio por clase\n\n- [Apuntes de los días 2–13]('+base+'clases/)\n- [Colecciones y streams]('+base+'colecciones/)\n- [Laboratorio de lógica interactivo]('+base+'laboratorio/trazas/)\n' : ''; 
   return '---\ntitle: '+JSON.stringify(title)+'\n---\n'+home+related+provenance+'\n'+processor.stringify(tree);
 }
 async function main() {
